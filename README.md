@@ -1,4 +1,4 @@
-# OaksGen-Engineering_v2.0 - Sistema MLOps de Inferencia e Inspección Industrial para detección de fallas en componentes de Sheetmetal y Ornamentaciones de Plástico.
+# OaksGen-Engineering_v2.0: Sistema MLOps de Inferencia e Inspección Industrial para detección de fallas en componentes de Sheetmetal y Ornamentaciones de Plástico.
 
 ## Estructura del Repositorio
 - `app/`: Código fuente de la API FastAPI y Motor RAG Normativo.
