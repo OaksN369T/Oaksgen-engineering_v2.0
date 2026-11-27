@@ -1,4 +1,4 @@
-# OaksGen-Engineering v2.0 - Oaks Motors Industries
+# OaksGen-Engineering_v2.0 - Oaks Motors Industries
 Sistema MLOps de Inferencia e Inspección Industrial para detección de fallas en componentes de Sheetmetal y Ornamentaciones de Plástico.
 
 ## Estructura del Repositorio
